@@ -157,6 +157,17 @@ button{font:inherit;cursor:pointer;color:inherit;border:0;background:none;}
 .track-card p{font-size:.78rem;color:var(--dim);line-height:1.75;word-break:keep-all;margin-bottom:12px;}
 .track-card .tcn{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:800;}
 
+/* 제작자 · 문의 */
+.credit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 22px;
+  margin-top:22px;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:13px;
+  font-size:.8rem;color:var(--mid);}
+.credit span{font-size:.7rem;font-weight:700;color:var(--dim);margin-right:8px;}
+.credit-who b{font-size:.92rem;font-weight:800;color:var(--text);margin-right:6px;}
+.credit-who em{font-style:normal;color:var(--dim);}
+.credit-contact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;}
+.credit-contact span{margin-right:0;}
+.credit-contact a{color:var(--sky-d);font-weight:700;text-decoration:none;word-break:break-all;}
+.credit-contact a:hover{text-decoration:underline;}
 .stat-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);}
 .stat-row div{display:flex;flex-direction:column;}
 .stat-row b{font-size:1.3rem;font-weight:800;color:var(--sky-d);letter-spacing:-.02em;}
